@@ -1,0 +1,20 @@
+From: security@paypal-verify-account.com
+To: user@example.com
+Subject: CRITICAL: Your account access is limited
+Date: Mon, 2 Feb 2026 12:00:00 -0000
+Reply-To: hacker@bad-domain.com
+Message-ID: <danger-456@malicious.com>
+Content-Type: text/html
+
+<html>
+<body>
+    <p>Dear Customer,</p>
+    <p>We have detected suspicious activity on your account.</p>
+    <p><b>Your account will be suspended in 24 hours if you do not verify.</b></p>
+    <p style="display:none">HIDDEN TEXT TO BYPASS FILTERS</p>
+    <br>
+    <a href="http://192.168.1.55/update-details.exe">VERIFY NOW</a>
+    <br>
+    <p>Failure to act will result in permanent data loss.</p>
+</body>
+</html>

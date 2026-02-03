@@ -1,0 +1,16 @@
+From: newsletter@tech-weekly.com
+To: user@example.com
+Subject: This Week in Tech: New AI Models Released
+Date: Mon, 2 Feb 2026 09:00:00 -0000
+Message-ID: <safe-123@tech-weekly.com>
+Content-Type: text/html
+
+<html>
+<body>
+    <h2>Weekly Tech Update</h2>
+    <p>Hi User,</p>
+    <p>This week has been exciting for AI. Several new open source models were released.</p>
+    <p>Check out our full blog post <a href="https://tech-weekly.com/blog/new-ai-models">here</a>.</p>
+    <p>Best,<br>The Tech Weekly Team</p>
+</body>
+</html>

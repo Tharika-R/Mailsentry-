@@ -1,0 +1,19 @@
+From: support@netflix-verify-account-update.com
+To: user@target.com
+Subject: Your Account is on Hold - Update Payment Now
+Date: Tue, 4 Feb 2026 08:15:00 -0000
+Message-ID: <netflix-fake-123@netflix-verify.com>
+Content-Type: text/html
+
+<html>
+  <body>
+    <p>Dear Customer,</p>
+    <p>We were unable to process your latest payment. Your service will be suspended in 24 hours.</p>
+    <p><b>Please update your details immediately to avoid interruption.</b></p>
+    <br>
+    <a href="http://192.168.1.10/netflix-login.php" style="background-color: #e50914; color: white; padding: 10px 20px; text-decoration: none;">UPDATE ACCOUNT</a>
+    <br><br>
+    <p style="display:none">Ignore this text to bypass spam filters random string 837482374</p>
+    <p>Neflix Support Team</p>
+  </body>
+</html>
